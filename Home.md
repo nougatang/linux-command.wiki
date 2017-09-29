@@ -16,3 +16,9 @@
 
 # shell
 
+# issues
+- vim up,down,left,right key become a,b,c,d
+```
+$ sudo apt-get remove vim-commen
+$ sudo apt-get install vim
+```
