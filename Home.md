@@ -1,10 +1,21 @@
-# 1. firewall
+# 1. network
 - open firewall port
+
 `$ iptables -A INPUT -p tcp --dport 22 -j ACCEPT`
 - close firewall port 
+
 `$ iptables -A INPUT -p tcp --dport 22 -j DROP`
 - check port status
+
 `$ iptables -L -n`
+- check net port
+
+```
+$ netstat -anp
+  a mean's show all option
+  n mean's refuse alias print
+  p mean's show pid
+```
 
 # file
 
