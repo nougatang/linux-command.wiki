@@ -174,7 +174,7 @@ CPython version: 2.7.13
 OpenSSL version: OpenSSL 1.0.1t  3 May 2016
 ```
 
-## 1.5. MongoDB数据库
+## 4. MongoDB数据库
 - 版本
 *MongoDB shell version v3.4.9*
 
@@ -235,7 +235,7 @@ $ tar -xf mdb.tar
 $ mongorestore -d test mdb/test
 ```
 
-## 1.6. Redis键值数据库
+## 5. Redis键值数据库
 - 版本
 
 *3.2.11*
@@ -275,7 +275,7 @@ $ ./redis-cli
 127.0.0.1:6379> 
 ```
 
-## 1.7. Tomcat Web容器
+## 6. Tomcat Web容器
 - 版本
 
 *apache-tomcat-8.5.20*
