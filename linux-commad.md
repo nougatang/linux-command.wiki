@@ -18,8 +18,16 @@ $ netstat -anp
 ```
 
 # file
+- delete duplicate line, but this method only remove neighbor duplicate line
+```
+$ uniq -c test.file
+  c mean's count duplicate times
+```
+- sort single line in file
 
-# system info or properties
+`$ sort test.file `
+
+# system info & properties
 - system release info, version...
 `$ cat /etc/os-release`
 
