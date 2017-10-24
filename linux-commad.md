@@ -26,6 +26,8 @@ $ uniq -c test.file
 - sort single line in file
 
 `$ sort test.file `
+- replace *target* with *replament*
+`sed 's/target/replament/'
 
 # system info & properties
 - system release info, version...
